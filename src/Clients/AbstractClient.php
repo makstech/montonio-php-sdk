@@ -132,9 +132,6 @@ abstract class AbstractClient
     private function handleResponse(int $httpStatus, string $response, ?CurlHandle $ch = null): array
     {
         if ($httpStatus >= 200 && $httpStatus <= 299) {
-            if ($ch !== null) {
-                curl_close($ch);
-            }
             return json_decode($response, true) ?? [];
         }
 
