@@ -15,7 +15,7 @@ categories:
       - 'chore'
       - 'ci'
       - 'documentation'
-change-template: '- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)'
+change-template: '- $CHANGE_TITLE $CHANGE_AUTHORS ($CHANGE_REFERENCE)'
 template: |
   ## Changes
 
